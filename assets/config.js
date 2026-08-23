@@ -6,7 +6,7 @@ window.DECK = {
   // --- The college you are pitching to -----------------------
   collegeName:    "YOUR COLLEGE",          // shown on the climax slide
   collegeDomain:  "college.ac.in",         // used in the identity slides
-  collegeAccent:  "#6C8CFF",               // one accent colour for the whole deck
+  collegeAccent:  "#D8A24A",               // one accent colour for the whole deck
 
   // --- The live product --------------------------------------
   demoUrl:        "https://college-os-web.vercel.app",
@@ -14,10 +14,12 @@ window.DECK = {
   // --- Commercials -------------------------------------------
   showCommercials: true,                   // false = hide cohort + price + why-price slides
   cohortSize:      10,
+  cohortOnboarded: 2,                      // colleges already signed; drives the slot row
   price:           "\u20B930,000",
   pricePeriod:     "/ year",
 
   // --- Presenter ---------------------------------------------
-  presenterName:  "",
-  talkMinutes:    22
+  presenterName:  "",                     // shown on the closing slide
+  presenterEmail: "",                     // leave empty to hide
+  presenterPhone: ""                      // leave empty to hide
 };

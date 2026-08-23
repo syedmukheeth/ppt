@@ -1,5 +1,5 @@
 /* ==========================================================================
-   CollegeOS deck runtime — no dependencies, works from file:// or http://
+   CollegeOS deck runtime. No dependencies, works from file:// or http://
    ========================================================================== */
 (function () {
   "use strict";
@@ -7,14 +7,16 @@
   var CFG = Object.assign({
     collegeName: "YOUR COLLEGE",
     collegeDomain: "college.ac.in",
-    collegeAccent: "#6C8CFF",
+    collegeAccent: "#D8A24A",
     demoUrl: "https://college-os-web.vercel.app",
     showCommercials: true,
     cohortSize: 10,
-    price: "₹30,000",
+    cohortOnboarded: 2,
+    price: "\u20B930,000",
     pricePeriod: "/ year",
     presenterName: "",
-    talkMinutes: 22
+    presenterEmail: "",
+    presenterPhone: ""
   }, window.DECK || {});
 
   var SECTION_LABEL = {
@@ -30,19 +32,13 @@
   var hudSec = document.getElementById("hud-sec");
   var hudTitle = document.getElementById("hud-title");
   var hudCount = document.getElementById("hud-count");
-  var hudTimer = document.getElementById("hud-timer");
-  var notesEl = document.getElementById("notes");
-  var notesBody = document.getElementById("notes-body");
   var overview = document.getElementById("overview");
   var overviewGrid = document.getElementById("overview-grid");
-  var jumpEl = document.getElementById("jump");
-  var helpEl = document.getElementById("help");
   var dotsEl = document.getElementById("dots");
 
   var slides = [];
   var index = 0;
   var step = 0;
-  var jumpBuf = "";
 
   /* ---------- config: accent + token substitution ------------------------ */
 
@@ -53,9 +49,13 @@
       .replace(/\{\{collegeName\}\}/g, CFG.collegeName)
       .replace(/\{\{collegeDomain\}\}/g, CFG.collegeDomain)
       .replace(/\{\{cohortSize\}\}/g, CFG.cohortSize)
+      .replace(/\{\{cohortOnboarded\}\}/g, CFG.cohortOnboarded)
+      .replace(/\{\{cohortRemaining\}\}/g, CFG.cohortSize - CFG.cohortOnboarded)
       .replace(/\{\{price\}\}/g, CFG.price)
       .replace(/\{\{pricePeriod\}\}/g, CFG.pricePeriod)
-      .replace(/\{\{presenterName\}\}/g, CFG.presenterName);
+      .replace(/\{\{presenterName\}\}/g, CFG.presenterName)
+      .replace(/\{\{presenterEmail\}\}/g, CFG.presenterEmail)
+      .replace(/\{\{presenterPhone\}\}/g, CFG.presenterPhone);
   }
 
   function substituteTokens(root) {
@@ -89,6 +89,16 @@
 
     buildOverview();
     buildDots();
+    markMissingShots();
+    tidySignature();
+  }
+
+  /* drop empty contact chips on the closing slide */
+  function tidySignature() {
+    var chips = stage.querySelectorAll(".sign span");
+    Array.prototype.forEach.call(chips, function (el) {
+      if (!el.textContent.trim()) el.remove();
+    });
   }
 
   function buildDots() {
@@ -194,6 +204,34 @@
     });
   }
 
+  /* ---------- screenshots --------------------------------------------------- */
+
+  function addShotChrome(fig) {
+    if (!fig.dataset.url || fig.querySelector(".bar")) return;
+    var bar = document.createElement("div");
+    bar.className = "bar";
+    var dots = document.createElement("span");
+    dots.className = "dots";
+    for (var i = 0; i < 3; i++) dots.appendChild(document.createElement("i"));
+    var url = document.createElement("span");
+    url.className = "url";
+    url.textContent = tokens(fig.dataset.url);
+    bar.appendChild(dots);
+    bar.appendChild(url);
+    fig.insertBefore(bar, fig.firstChild);
+  }
+
+  function markMissingShots() {
+    var imgs = stage.querySelectorAll(".shot img");
+    Array.prototype.forEach.call(imgs, function (img) {
+      var fig = img.closest(".shot");
+      addShotChrome(fig);
+      if (img.complete && img.naturalWidth === 0) fig.classList.add("missing");
+      img.addEventListener("error", function () { fig.classList.add("missing"); });
+      img.addEventListener("load", function () { fig.classList.remove("missing"); });
+    });
+  }
+
   /* ---------- navigation --------------------------------------------------- */
 
   function stepsOf(slide) {
@@ -213,9 +251,6 @@
     hudTitle.textContent = cur.dataset.title || "";
     hudCount.textContent = (index + 1) + " / " + slides.length;
     bar.style.width = ((index + 1) / slides.length * 100) + "%";
-
-    var tpl = cur.querySelector("template.notes");
-    notesBody.innerHTML = tpl ? tokens(tpl.innerHTML) : '<p class="dimtext">No notes for this slide.</p>';
 
     if (location.hash !== "#/" + (index + 1)) {
       history.replaceState(null, "", "#/" + (index + 1));
@@ -279,31 +314,6 @@
     overview.classList.toggle("on", on);
   }
 
-  /* ---------- timer ---------------------------------------------------------- */
-
-  var timerStart = null, timerTick = null;
-
-  function paintTimer() {
-    if (!timerStart) return;
-    var sec = Math.floor((Date.now() - timerStart) / 1000);
-    var m = Math.floor(sec / 60), s = sec % 60;
-    hudTimer.textContent = String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
-    hudTimer.classList.toggle("over", m >= CFG.talkMinutes);
-  }
-
-  function toggleTimer() {
-    if (timerStart) {
-      clearInterval(timerTick);
-      timerStart = null; timerTick = null;
-      hudTimer.classList.remove("run");
-      return;
-    }
-    timerStart = Date.now();
-    hudTimer.classList.add("run");
-    paintTimer();
-    timerTick = setInterval(paintTimer, 1000);
-  }
-
   /* ---------- keys ------------------------------------------------------------ */
 
   function inFrameOrField(e) {
@@ -313,25 +323,8 @@
 
   document.addEventListener("keydown", function (e) {
     if (inFrameOrField(e)) return;
-    var k = e.key;
 
-    if (k >= "0" && k <= "9") {
-      jumpBuf += k;
-      jumpEl.textContent = jumpBuf;
-      jumpEl.classList.add("on");
-      return;
-    }
-    if (k === "Enter" && jumpBuf) {
-      goto(parseInt(jumpBuf, 10) - 1, false);
-      jumpBuf = ""; jumpEl.classList.remove("on");
-      return;
-    }
-    if (jumpBuf && k === "Escape") {
-      jumpBuf = ""; jumpEl.classList.remove("on");
-      return;
-    }
-
-    switch (k) {
+    switch (e.key) {
       case "ArrowRight": case " ": case "PageDown": case "Spacebar":
         e.preventDefault(); next(); break;
       case "ArrowLeft": case "PageUp":
@@ -343,15 +336,11 @@
       case "Home": goto(0, false); break;
       case "End": goto(slides.length - 1, true); break;
       case "o": case "O": toggleOverview(); break;
-      case "?": case "/": helpEl.classList.toggle("on"); break;
       case "Escape":
-        if (helpEl.classList.contains("on")) helpEl.classList.remove("on");
-        else if (overview.classList.contains("on")) toggleOverview(false);
+        if (overview.classList.contains("on")) toggleOverview(false);
         else if (document.body.classList.contains("is-blackout")) document.body.classList.remove("is-blackout");
         else toggleOverview(true);
         break;
-      case "s": case "S": notesEl.classList.toggle("on"); break;
-      case "t": case "T": toggleTimer(); break;
       case "b": case "B": document.body.classList.toggle("is-blackout"); break;
       case "f": case "F":
         if (document.fullscreenElement) document.exitFullscreen();
@@ -367,8 +356,6 @@
     if (e.target.closest("a,button")) return;
     next();
   });
-
-  helpEl.addEventListener("click", function () { helpEl.classList.remove("on"); });
 
   var touchX = null;
   stage.addEventListener("touchstart", function (e) { touchX = e.touches[0].clientX; }, { passive: true });
@@ -391,5 +378,5 @@
   var startAt = parseInt((location.hash || "").replace("#/", ""), 10);
   goto(startAt ? startAt - 1 : 0, false);
 
-  console.log("CollegeOS deck — " + slides.length + " slides. Keys: ← → O S T B F, digits+Enter to jump.");
+  console.log("CollegeOS deck: " + slides.length + " slides. Keys: arrows, O, B, F.");
 })();

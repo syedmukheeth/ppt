@@ -3,16 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CollegeOS — The Digital Experience Layer for Modern Colleges</title>
+<title>CollegeOS: the digital experience layer for modern colleges</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="assets/deck.css">
 </head>
 <body>
 
 <div id="bar"></div>
-<div id="grain"></div>
 
 <main id="stage">
 
@@ -23,116 +22,95 @@
     <h1 class="mega">Where does a student go<br>when they need something?</h1>
     <p class="lede" data-step>Attendance. Notes. Question papers. Results. Placements. Notices.</p>
   </div>
-  <template class="notes">
-    <p class="say">"Before I show you CollegeOS, I want you to think about a normal student for a moment."</p>
-    <p class="say">"They want to check attendance. Where do they go?"</p>
-    <p class="beat">Pause</p>
-    <p class="say">"They need previous question papers?" ... "Notes?" ... "Results?" ... "Placement opportunities?" ... "College notices?"</p>
-    <p class="say">"Is all of that available to them in one place?"</p>
-    <p class="beat">Do not answer for them. Next slide.</p>
-  </template>
 </section>
 
 <!-- ============================================================ 2 -->
-<section class="slide" data-sec="problem" data-title="The college digital experience today">
+<section class="slide" data-sec="problem" data-title="Where the student actually goes">
   <div class="wrap">
-    <p class="kicker muted">The college digital experience today</p>
-    <div class="cols cols-2" style="align-items:center">
-      <div class="diagram">
-        <svg viewBox="0 0 620 400" role="img" aria-label="Fragmented college systems">
-          <rect class="box hi" x="240" y="10" width="140" height="44" rx="10"/>
-          <text class="a" x="310" y="37" text-anchor="middle">COLLEGE</text>
+    <p class="kicker muted">One student. One ordinary week.</p>
+    <div class="cols cols-2" style="align-items:center;grid-template-columns:1.12fr .88fr">
 
-          <path class="link" d="M310 54 V90 H70 V130"/>
-          <path class="link" d="M310 54 V130"/>
-          <path class="link" d="M310 54 V90 H550 V130"/>
+      <div class="scatter">
+        <span class="who">A student</span>
 
-          <rect class="box" x="10" y="130" width="120" height="42" rx="9"/>
-          <text x="70" y="156" text-anchor="middle">WEBSITE</text>
-          <rect class="box" x="250" y="130" width="120" height="42" rx="9"/>
-          <text x="310" y="156" text-anchor="middle">WHATSAPP</text>
-          <rect class="box" x="490" y="130" width="120" height="42" rx="9"/>
-          <text x="550" y="156" text-anchor="middle">ERP</text>
+        <div class="node n1" data-step>
+          <span class="need">Attendance</span>
+          <p class="where">An Excel sheet the class in charge forwards on WhatsApp</p>
+        </div>
+        <div class="node n2" data-step>
+          <span class="need">Notes</span>
+          <p class="where">A group chat, somewhere above 400 messages</p>
+        </div>
+        <div class="node n3" data-step>
+          <span class="need">Question papers</span>
+          <p class="where">A senior's phone, forwarded from another senior</p>
+        </div>
+        <div class="node n4" data-step>
+          <span class="need">Results</span>
+          <p class="where">A different portal, with a different password</p>
+        </div>
+        <div class="node n5" data-step>
+          <span class="need">Notices</span>
+          <p class="where">A PDF someone screenshotted</p>
+        </div>
 
-          <path class="link" d="M310 172 V210"/>
-          <rect class="box" x="250" y="210" width="120" height="42" rx="9"/>
-          <text x="310" y="236" text-anchor="middle">EXCEL</text>
-
-          <path class="link" d="M70 172 V270 H550 V172"/>
-          <path class="link" d="M310 252 V270"/>
-          <path class="link" d="M310 270 V300"/>
-
-          <rect class="box" x="230" y="300" width="160" height="42" rx="9"/>
-          <text x="310" y="326" text-anchor="middle">PDFs / FORMS</text>
-          <path class="link" d="M310 342 V366"/>
-          <text x="310" y="384" text-anchor="middle">SEPARATE PORTALS</text>
+        <svg class="threads" data-step viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+          <path pathLength="100" d="M50 50 C 52 34, 34 30, 17 15"/>
+          <path pathLength="100" d="M50 50 C 44 36, 62 22, 76 11"/>
+          <path pathLength="100" d="M50 50 C 34 52, 30 70, 14 66"/>
+          <path pathLength="100" d="M50 50 C 66 44, 68 68, 80 60"/>
+          <path pathLength="100" d="M50 50 C 56 62, 38 78, 44 92"/>
         </svg>
       </div>
+
       <div style="display:flex;flex-direction:column;gap:22px">
-        <h2 class="big">The software exists.<br><span class="accent">The experience is fragmented.</span></h2>
-        <p class="lede">Colleges are not short of technology. Websites, ERP, WhatsApp groups, Excel sheets, PDFs, separate portals — all of it already exists.</p>
-        <p class="lede"><strong>The student experiences all of them as separate worlds.</strong></p>
+        <h2 class="big">Every problem here already has a solution.<br><span class="accent">None of them live in the same place.</span></h2>
+        <p class="lede"><strong>The student is the one holding it together.</strong></p>
       </div>
+
     </div>
   </div>
-  <template class="notes">
-    <p class="say">"The problem isn't that colleges don't have technology."</p>
-    <p class="say">"They have websites. They have ERP systems. They have WhatsApp groups. They have Excel sheets. They have PDFs. They have different portals."</p>
-    <p class="say">"The problem is that the student experiences all of them as separate worlds."</p>
-  </template>
 </section>
 
 <!-- ============================================================ 3 -->
-<section class="slide" data-sec="problem" data-title="The student's week">
+<section class="slide" data-sec="problem" data-title="It is not only the student">
   <div class="wrap">
-    <p class="kicker">The student's week</p>
-    <div class="cols cols-5">
-      <div class="card day" data-step><span class="d">MONDAY</span><p class="q">"Am I short on attendance?"</p></div>
-      <div class="card day" data-step><span class="d">TUESDAY</span><p class="q">"Where are the previous question papers?"</p></div>
-      <div class="card day" data-step><span class="d">WEDNESDAY</span><p class="q">"Where are the notes?"</p></div>
-      <div class="card day" data-step><span class="d">THURSDAY</span><p class="q">"Where are my results?"</p></div>
-      <div class="card day" data-step><span class="d">FRIDAY</span><p class="q">"Which placements can I apply for?"</p></div>
-    </div>
-    <h2 class="big" data-step>Five questions. Five places to search.</h2>
-  </div>
-  <template class="notes">
-    <p class="beat">Reveal one day per press</p>
-    <p class="say">"None of these are difficult problems individually."</p>
-    <p class="say">"But together, they create friction every single day."</p>
-    <p class="say">"And that's where we started."</p>
-  </template>
-</section>
-
-<!-- ============================================================ 4 -->
-<section class="slide" data-sec="problem" data-title="It's not only the student">
-  <div class="wrap">
-    <p class="kicker muted">It is not only the student</p>
+    <p class="kicker muted">The same week, from three sides</p>
     <div class="cols cols-3">
       <div class="card" data-step>
         <span class="num">01</span><h3>STUDENT</h3>
-        <p class="dimtext">Find information</p>
-        <ul><li>Attendance</li><li>Notes</li><li>Results</li><li>Placements</li><li>Notices</li></ul>
+        <p class="voice">Looking for information.</p>
+        <ul>
+          <li>Five things to find, five different places</li>
+          <li>Most of it arrives in a group chat</li>
+          <li>Sees the notice after the last date</li>
+        </ul>
       </div>
-      <div class="card" data-step>
+      <div class="card hi" data-step>
         <span class="num">02</span><h3>FACULTY</h3>
-        <p class="dimtext">Manage information</p>
-        <ul><li>Students</li><li>Attendance</li><li>Academic information</li><li>Resources</li><li>Communication</li></ul>
+        <p class="voice">Keeping the records.</p>
+        <ul>
+          <li>Attendance goes into a register, then Excel, then WhatsApp</li>
+          <li>The list of students below 75% is made by hand</li>
+          <li>Internal marks typed twice: once in a sheet, once on the university portal</li>
+        </ul>
       </div>
       <div class="card" data-step>
-        <span class="num">03</span><h3>COLLEGE</h3>
-        <p class="dimtext">Control information</p>
-        <ul><li>Website &amp; branding</li><li>Admissions</li><li>Enquiries</li><li>Departments</li><li>Administration</li></ul>
+        <span class="num">03</span><h3>THE COLLEGE</h3>
+        <p class="voice">Waiting on someone else.</p>
+        <ul>
+          <li>One notice on the website means calling the developer</li>
+          <li>A small update waits days, sometimes the whole week</li>
+          <li>No fixed process: notices, enquiries and approvals move on calls and messages</li>
+          <li>An enquiry nobody follows up is a seat the college does not fill</li>
+        </ul>
       </div>
     </div>
-    <h2 class="big" data-step>Three users. One fragmented ecosystem.</h2>
+    <h2 class="big" data-step>This is not one person's problem.<br><span class="accent">It is how the college runs.</span></h2>
   </div>
-  <template class="notes">
-    <p class="say">"So we stopped looking at this as a website problem."</p>
-    <p class="say">"We started looking at it as a college experience problem."</p>
-  </template>
 </section>
 
-<!-- ============================================================ 5 -->
+<!-- ============================================================ 4 -->
 <section class="slide slide--dark" data-sec="problem" data-title="What if one digital layer?">
   <div class="wrap">
     <h2 class="mega">What if the college had<br>one digital layer?</h2>
@@ -143,12 +121,9 @@
       One place for administration.
     </div>
   </div>
-  <template class="notes">
-    <p class="beat">Let it sit. Do not rush.</p>
-  </template>
 </section>
 
-<!-- ============================================================ 6 -->
+<!-- ============================================================ 5 -->
 <section class="slide slide--title" data-sec="product" data-title="CollegeOS">
   <div class="wrap">
     <h1 class="wordmark">COLLEGE<span class="os">OS</span></h1>
@@ -159,18 +134,14 @@
       <div class="card hi"><h3>STUDENT &amp; FACULTY</h3><p class="dimtext">Role-based daily experience</p></div>
     </div>
   </div>
-  <template class="notes">
-    <p class="say">"That's what CollegeOS is."</p>
-    <p class="say">"It combines the public college website, the college's content management layer and role-based student, faculty and administrative experiences into one platform."</p>
-  </template>
 </section>
 
-<!-- ============================================================ 7 -->
+<!-- ============================================================ 6 -->
 <section class="slide" data-sec="product" data-title="The new college experience">
   <div class="wrap">
     <p class="kicker">The new college experience</p>
     <div class="diagram">
-      <svg viewBox="0 0 900 380" role="img" aria-label="CollegeOS architecture">
+      <svg viewBox="0 0 900 340" role="img" aria-label="CollegeOS architecture">
         <rect class="box hi" x="360" y="8" width="180" height="46" rx="11"/>
         <text class="a" x="450" y="36" text-anchor="middle">COLLEGEOS</text>
 
@@ -195,81 +166,26 @@
         <rect class="box" x="805" y="226" width="90" height="40" rx="9"/>
         <text x="850" y="251" text-anchor="middle">ADMIN</text>
 
-        <path class="link" d="M150 166 V330 H450 V166"/>
-        <path class="link" d="M450 166 V330"/>
-        <rect class="box hi" x="350" y="330" width="200" height="44" rx="10"/>
-        <text class="a" x="450" y="357" text-anchor="middle">COLLEGE DATA</text>
       </svg>
     </div>
   </div>
-  <template class="notes">
-    <p class="say">"The idea is simple."</p>
-    <p class="say">"The public sees the college. The college controls its content. Students and faculty get their own experiences."</p>
-    <p class="say">"And the information belongs to one connected platform."</p>
-  </template>
 </section>
 
-<!-- ============================================================ 8 -->
+<!-- ============================================================ 7 -->
 <section class="slide slide--dark" data-sec="demo" data-title="Let me show you.">
   <div class="wrap" style="align-items:center;text-align:center">
     <h2 class="mega">Let me show you.</h2>
   </div>
-  <template class="notes">
-    <p class="beat">Stop talking. Next press opens the live product.</p>
-    <p>Demo map: LOOK &rarr; CHANGE &rarr; LOGIN &rarr; BREAK &rarr; ASK &rarr; CLOSE</p>
-  </template>
 </section>
 
-<!-- ============================================================ D1 -->
-<section class="slide slide--demo" data-sec="demo" data-title="LIVE — Homepage" data-demo="/">
+<!-- ============================================================ 8 -->
+<section class="slide slide--demo" data-sec="demo" data-title="LIVE: homepage" data-demo="/">
   <div class="wrap">
     <div class="chrome">
       <span class="act">Act 1 &middot; Look</span>
-      <span class="say">Scroll slowly. Hero &rarr; programmes &rarr; departments &rarr; admissions &rarr; placements &rarr; campus &rarr; footer.</span>
     </div>
     <div class="frame"></div>
-    <div class="hint"><span class="k">Say only</span><span>"This is the public experience."</span><span>Then stop.</span></div>
   </div>
-  <template class="notes">
-    <p class="beat">Do not explain technology yet</p>
-    <p class="say">"This is the public experience."</p>
-    <p class="say">"But the interesting part isn't just how it looks. It's what the college can control behind it."</p>
-  </template>
-</section>
-
-<!-- ============================================================ D2 -->
-<section class="slide slide--demo" data-sec="demo" data-title="LIVE — Departments &amp; dark mode" data-demo="/departments">
-  <div class="wrap">
-    <div class="chrome">
-      <span class="act">Act 1 &middot; Look</span>
-      <span class="say">Open one department page. Then the section rail. Then toggle dark mode.</span>
-    </div>
-    <div class="frame"></div>
-    <div class="hint"><span class="k">Beat</span><span>Department page</span><span>Section rail</span><span>Dark mode</span></div>
-  </div>
-  <template class="notes">
-    <p>Show the depth of a single department page — this is where they realise it is not a template brochure site.</p>
-    <p class="beat">Toggle dark mode, then move on quickly</p>
-  </template>
-</section>
-
-<!-- ============================================================ D3 -->
-<section class="slide slide--demo" data-sec="demo" data-title="LIVE — Make it their college" data-demo="/">
-  <div class="wrap">
-    <div class="chrome">
-      <span class="act">Act 2 &middot; Change</span>
-      <span class="say">Branding: college name &rarr; logo &rarr; primary colour &rarr; accent &rarr; Save &rarr; Refresh.</span>
-    </div>
-    <div class="frame"></div>
-    <div class="hint"><span class="k">Ask first</span><span>"Can I use your college as an example?"</span><span class="k">After save</span><span>STOP TALKING</span></div>
-  </div>
-  <template class="notes">
-    <p class="say">"Can I use your college as an example?"</p>
-    <p>Change: college name, logo, primary colour, accent colour. Save. Refresh.</p>
-    <p class="beat">Then stop talking. Let them look.</p>
-    <p class="say">"Same platform. Different institution."</p>
-    <p class="say">"The college doesn't need a developer every time it wants to change its identity."</p>
-  </template>
 </section>
 
 <!-- ============================================================ 9 -->
@@ -277,190 +193,254 @@
   <div class="wrap">
     <h2 class="mega">What does a student<br>actually see?</h2>
   </div>
-  <template class="notes"><p class="beat">Then log in. Next slide is the live login.</p></template>
-</section>
-
-<!-- ============================================================ D4 -->
-<section class="slide slide--demo" data-sec="demo" data-title="LIVE — Student login &amp; dashboard" data-demo="/login">
-  <div class="wrap">
-    <div class="chrome">
-      <span class="act">Act 3 &middot; Login</span>
-      <span class="say">Sign in as a student. Dashboard &rarr; attendance &rarr; results &rarr; resources &rarr; placements.</span>
-    </div>
-    <div class="frame"></div>
-    <div class="hint"><span class="k">One story</span><span>Not twenty features</span><span>Attendance shortage is the moment</span></div>
-  </div>
-  <template class="notes">
-    <p class="say">"This is not a generic dashboard. This is the student's view of their college."</p>
-    <p>Attendance: overall 88.5%, then Computer Networks at 70.5% with a warning.</p>
-    <p class="say">"The student doesn't just see an attendance percentage. They can see where they actually need to take action."</p>
-    <p>Then results, then resources, then placements (5 of 6 eligible).</p>
-  </template>
 </section>
 
 <!-- ============================================================ 10 -->
-<section class="slide" data-sec="demo" data-title="Attendance &amp; results become useful">
+<section class="slide slide--proof" data-sec="demo" data-title="The student dashboard">
   <div class="wrap">
-    <p class="kicker">The student experience</p>
-    <div class="cols cols-4">
-      <div class="card"><div class="stat"><span class="v">88.5%</span><span class="l">Overall attendance</span></div></div>
-      <div class="card hi"><div class="stat warn"><span class="v">70.5%</span><span class="l">Computer Networks &mdash; action needed</span></div></div>
-      <div class="card"><div class="stat"><span class="v">8.79</span><span class="l">CGPA</span></div></div>
-      <div class="card"><div class="stat ok"><span class="v">5/6</span><span class="l">Placement drives eligible</span></div></div>
-    </div>
-    <h2 class="big">The system turns academic data<br>into something the student can act on.</h2>
+    <p class="kicker">Student portal &middot; Dashboard</p>
+      <figure class="shot" data-shot="assets/shots/dashboard.png" data-url="{{collegeDomain}}/portal">
+        <img src="assets/shots/dashboard.png" alt="CollegeOS student dashboard showing attendance, CGPA, eligible drives and notices">
+      </figure>
+    <p class="lede" data-step>Five things the student used to chase. <strong>One screen, one login.</strong></p>
   </div>
-  <template class="notes">
-    <p class="say">"Instead of students hunting through result PDFs, their academic history becomes part of their personal dashboard."</p>
-  </template>
 </section>
 
 <!-- ============================================================ 11 -->
-<section class="slide" data-sec="demo" data-title="Resources &amp; placements">
+<section class="slide slide--proof" data-sec="demo" data-title="Attendance">
   <div class="wrap">
-    <div class="cols cols-2">
-      <div class="card">
-        <span class="num">RESOURCES</span>
-        <h3>Notes, question papers, academic resources</h3>
-        <p class="lede">Information that belongs to the institution shouldn't disappear inside someone's WhatsApp chat.</p>
-      </div>
-      <div class="card hi">
-        <span class="num">PLACEMENTS</span>
-        <h3>Six drives in the system. Five this student is eligible for.</h3>
-        <p class="lede">The experience is personalised to the student, not a noticeboard everyone has to filter themselves.</p>
-      </div>
-    </div>
+    <p class="kicker">Student portal &middot; Attendance</p>
+      <figure class="shot" data-shot="assets/shots/attendance.png" data-url="{{collegeDomain}}/portal/attendance">
+        <img src="assets/shots/attendance.png" alt="Subject-wise attendance with a shortage alert for Computer Networks">
+      </figure>
+    <p class="lede" data-step>Subject by subject, with the shortage marked. <strong>The student sees it while it can still be fixed.</strong></p>
   </div>
-  <template class="notes">
-    <p class="say">"The objective is simple: information that belongs to the institution shouldn't disappear inside someone's WhatsApp chat."</p>
-    <p class="say">"There may be six drives in the system, but this particular student is eligible for five."</p>
-  </template>
 </section>
 
 <!-- ============================================================ 12 -->
-<section class="slide" data-sec="demo" data-title="Now imagine you're faculty">
+<section class="slide slide--proof" data-sec="demo" data-title="Results">
   <div class="wrap">
-    <h2 class="mega sm">Now imagine you're faculty.</h2>
-    <div class="cols cols-5">
-      <div class="card"><h3>Students</h3></div>
-      <div class="card"><h3>Attendance</h3></div>
-      <div class="card"><h3>Academic workflows</h3></div>
-      <div class="card"><h3>Resources</h3></div>
-      <div class="card"><h3>Department information</h3></div>
-    </div>
-    <p class="lede">Not another system to maintain &mdash; less scattered work than they already do.</p>
+    <p class="kicker">Student portal &middot; Results</p>
+      <figure class="shot" data-shot="assets/shots/results.png" data-url="{{collegeDomain}}/portal/results">
+        <img src="assets/shots/results.png" alt="Semester-wise results with grades, credits and CGPA">
+      </figure>
+    <p class="lede" data-step>Every semester in one place. <strong>No second portal, no password reset.</strong></p>
   </div>
-  <template class="notes">
-    <p class="say">"We don't want to give faculty another system to maintain. We want to reduce the scattered work they're already doing."</p>
-    <p class="beat">Then move on. Do not linger.</p>
-  </template>
 </section>
 
 <!-- ============================================================ 13 -->
-<section class="slide" data-sec="demo" data-title="Placement officer">
+<section class="slide slide--proof" data-sec="demo" data-title="Placements">
   <div class="wrap">
-    <p class="kicker">Placement officer</p>
-    <div class="cols cols-4">
-      <div class="card"><h3>Drives</h3></div>
-      <div class="card"><h3>Applicants</h3></div>
-      <div class="card"><h3>Eligibility</h3></div>
-      <div class="card"><h3>Placement workflow</h3></div>
-    </div>
-    <h2 class="big">The placement workflow becomes part of the institution's digital system &mdash; not spreadsheets, documents and messages.</h2>
+    <p class="kicker">Student portal &middot; Placements</p>
+      <figure class="shot" data-shot="assets/shots/placements.png" data-url="{{collegeDomain}}/portal/placements">
+        <img src="assets/shots/placements.png" alt="Placement drives with eligibility, CGPA cut-offs and deadlines">
+      </figure>
+    <p class="lede" data-step>Nine drives are open. The system already knows this student qualifies for one. <strong>Nobody has to filter a list by hand.</strong></p>
   </div>
-  <template class="notes">
-    <p class="say">"Instead of managing placement information across spreadsheets, documents and messages, the placement workflow becomes part of the institution's digital system."</p>
-  </template>
-</section>
-
-<!-- ============================================================ D5 -->
-<section class="slide slide--demo" data-sec="demo" data-title="LIVE — Access denied" data-demo="/login">
-  <div class="wrap">
-    <div class="chrome">
-      <span class="act">Act 4 &middot; Break it</span>
-      <span class="say">Logged in as a student, type /admin in the address bar. Access denied.</span>
-    </div>
-    <div class="frame"></div>
-    <div class="hint"><span class="k">Say</span><span>"This isn't a hidden button."</span><span class="k">Then</span><span>Move on &mdash; no RBAC lecture</span></div>
-  </div>
-  <template class="notes">
-    <p class="say">"And this isn't just a hidden button. The access control is enforced at the application and server level."</p>
-    <p class="beat">Do not give a five-minute RBAC lecture</p>
-  </template>
 </section>
 
 <!-- ============================================================ 14 -->
-<section class="slide" data-sec="demo" data-title="The college controls its own platform">
+<section class="slide slide--proof" data-sec="demo" data-title="Notices">
   <div class="wrap">
-    <p class="kicker">Administration</p>
-    <h2 class="mega sm">The college controls<br>its own platform.</h2>
-    <div class="cols cols-3">
-      <div class="card"><ul><li>CMS</li><li>Departments</li><li>Programmes</li></ul></div>
-      <div class="card"><ul><li>Notices</li><li>Admissions</li><li>Enquiries</li></ul></div>
-      <div class="card hi"><ul><li>Branding</li><li>Contact form &rarr; admin message</li><li>Content, without a developer</li></ul></div>
-    </div>
+    <p class="kicker">Student portal &middot; Notices</p>
+      <figure class="shot" data-shot="assets/shots/notices.png" data-url="{{collegeDomain}}/portal/notices">
+        <img src="assets/shots/notices.png" alt="College notices with tags, dates and pinned announcements">
+      </figure>
+    <p class="lede" data-step>The same notice that used to arrive as a forwarded screenshot. <strong>Now it has a date, a tag and a source.</strong></p>
   </div>
-  <template class="notes">
-    <p class="say">"The website shouldn't become a developer dependency."</p>
-    <p>Demonstrate: submit the contact form &rarr; show it arrive in admin as a contact message.</p>
-    <p class="say">"A student or parent enquiry doesn't just disappear into an email. It becomes part of the college workflow."</p>
-  </template>
 </section>
 
 <!-- ============================================================ 15 -->
-<section class="slide slide--dark" data-sec="microsoft" data-title="But there is one more problem">
+<section class="slide slide--statement" data-sec="demo" data-title="Now the faculty side">
   <div class="wrap">
-    <h2 class="mega">But there is one more problem.</h2>
-    <p class="big dimtext" data-step>Who is the student's digital identity?</p>
+    <h2 class="mega sm">Now the same thing,<br><span class="accent">for the faculty member.</span></h2>
+    <p class="lede" data-step>Register, then Excel, then WhatsApp. That was the old week.</p>
   </div>
-  <template class="notes"><p class="beat">Microsoft enters only now — after they understand CollegeOS</p></template>
 </section>
 
 <!-- ============================================================ 16 -->
-<section class="slide" data-sec="microsoft" data-title="The identity problem">
+<section class="slide slide--proof" data-sec="demo" data-title="Faculty dashboard">
   <div class="wrap">
-    <div class="cols cols-2" style="align-items:center">
-      <div class="diagram">
-        <svg viewBox="0 0 520 320" role="img" aria-label="Too many identities">
-          <rect class="box hi" x="20" y="16" width="130" height="42" rx="10"/>
-          <text class="a" x="85" y="43" text-anchor="middle">STUDENT</text>
-          <path class="link" d="M85 58 V300"/>
-          <path class="link" d="M85 90 H180"/><rect class="box" x="180" y="70" width="200" height="38" rx="9"/><text x="280" y="94" text-anchor="middle">Personal Gmail</text>
-          <path class="link" d="M85 138 H180"/><rect class="box" x="180" y="118" width="200" height="38" rx="9"/><text x="280" y="142" text-anchor="middle">WhatsApp</text>
-          <path class="link" d="M85 186 H180"/><rect class="box" x="180" y="166" width="200" height="38" rx="9"/><text x="280" y="190" text-anchor="middle">ERP account</text>
-          <path class="link" d="M85 234 H180"/><rect class="box" x="180" y="214" width="200" height="38" rx="9"/><text x="280" y="238" text-anchor="middle">Portal logins</text>
-          <path class="link" d="M85 282 H180"/><rect class="box" x="180" y="262" width="200" height="38" rx="9"/><text x="280" y="286" text-anchor="middle">Random accounts</text>
-        </svg>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:20px">
-        <h2 class="mega sm">Too many identities.</h2>
-        <p class="lede">Connecting the college experience isn't complete if every student still has a different login everywhere.</p>
-        <p class="lede"><strong>A modern college should be able to give every student and faculty member an institutional digital identity.</strong></p>
-      </div>
-    </div>
+    <p class="kicker">Faculty portal &middot; Dashboard</p>
+      <figure class="shot" data-shot="assets/shots/faculty-dashboard.png" data-url="{{collegeDomain}}/faculty">
+        <img src="assets/shots/faculty-dashboard.png" alt="Faculty dashboard showing classes, students taught, registers not started and shortages">
+      </figure>
+    <p class="lede" data-step>Six classes, fifty students, seven shortages. <strong>Nobody counted them by hand.</strong></p>
   </div>
-  <template class="notes">
-    <p class="say">"We realised that connecting the college experience isn't complete if every student still has a different login everywhere."</p>
-  </template>
 </section>
 
 <!-- ============================================================ 17 -->
-<section class="slide slide--statement" data-sec="microsoft" data-title="College identity">
+<section class="slide slide--proof" data-sec="demo" data-title="My classes">
   <div class="wrap">
-    <p class="kicker">One institutional identity</p>
-    <p class="mail">student<span class="at">@{{collegeDomain}}</span></p>
-    <p class="mail" data-step>faculty<span class="at">@{{collegeDomain}}</span></p>
-    <p class="mail" data-step>admin<span class="at">@{{collegeDomain}}</span></p>
-    <p class="lede" data-step>Instead of CollegeOS becoming another username and password, the college's Microsoft identity becomes the authentication layer.</p>
+    <p class="kicker">Faculty portal &middot; My classes</p>
+      <figure class="shot" data-shot="assets/shots/faculty-classes.png" data-url="{{collegeDomain}}/faculty/classes">
+        <img src="assets/shots/faculty-classes.png" alt="List of classes taught, each showing how many students are marked and how many are short">
+      </figure>
+    <p class="lede" data-step>Every class in one list, and next to each one: how many are marked, how many are short. <strong>Registers not started: zero.</strong></p>
   </div>
-  <template class="notes">
-    <p class="say">"This is where Microsoft 365 becomes part of the CollegeOS vision."</p>
-    <p class="say">"Instead of CollegeOS becoming another username and password, we can use the college's Microsoft identity as the authentication layer."</p>
-    <p>Microsoft Entra ID supports modern web sign-in over OAuth 2.0 / OpenID Connect, so the application delegates authentication instead of managing passwords.</p>
-  </template>
 </section>
 
 <!-- ============================================================ 18 -->
+<section class="slide slide--proof" data-sec="demo" data-title="Marking attendance">
+  <div class="wrap">
+    <p class="kicker">Faculty portal &middot; Attendance &amp; marks</p>
+      <figure class="shot" data-shot="assets/shots/faculty-register.png" data-url="{{collegeDomain}}/faculty/classes/attendance">
+        <img src="assets/shots/faculty-register.png" alt="Attendance register for Discrete Mathematics with per-student conducted, attended and percentage">
+      </figure>
+    <p class="lede" data-step>Classes conducted once at the top, attendance per student, percentage calculated as it is typed. <strong>Same screen for marks. Nothing is entered twice.</strong></p>
+  </div>
+</section>
+
+<!-- ============================================================ 19 -->
+<section class="slide slide--proof" data-sec="demo" data-title="Faculty notices">
+  <div class="wrap">
+    <p class="kicker">Faculty portal &middot; Notices</p>
+      <figure class="shot" data-shot="assets/shots/faculty-notices.png" data-url="{{collegeDomain}}/faculty/notices">
+        <img src="assets/shots/faculty-notices.png" alt="Faculty notices with tags, dates, an FDP announcement and an internal assessment marks deadline">
+      </figure>
+    <p class="lede" data-step>Register for the FDP by 10 July. Submit internal marks by 15 July. <strong>The deadline reaches the person who has to act on it.</strong></p>
+  </div>
+</section>
+
+<!-- ============================================================ 20 -->
+<section class="slide slide--proof" data-sec="demo" data-title="My students">
+  <div class="wrap">
+    <p class="kicker">Faculty portal &middot; My students</p>
+      <figure class="shot" data-shot="assets/shots/faculty-students.png" data-url="{{collegeDomain}}/faculty/students">
+        <img src="assets/shots/faculty-students.png" alt="Student list with names, institutional email addresses and account status">
+      </figure>
+    <p class="lede" data-step>Real accounts on the college domain, not a list that gets forwarded around. <strong>This is where the Microsoft identity fits.</strong></p>
+  </div>
+</section>
+
+<!-- ============================================================ 21 -->
+<section class="slide slide--statement" data-sec="demo" data-title="Now the placement cell">
+  <div class="wrap">
+    <h2 class="mega sm">And the placement cell,<br><span class="accent">in one season view.</span></h2>
+    <p class="lede" data-step>The numbers management asks for, without anyone building a sheet first.</p>
+  </div>
+</section>
+
+<!-- ============================================================ 22 -->
+<section class="slide slide--proof" data-sec="demo" data-title="Placement officer dashboard">
+  <div class="wrap">
+    <p class="kicker">Placement officer &middot; Dashboard</p>
+      <figure class="shot" data-shot="assets/shots/po-dashboard.png" data-url="{{collegeDomain}}/placements">
+        <img src="assets/shots/po-dashboard.png" alt="Placement officer dashboard with students placed, placement rate, open drives and drives closing this week">
+      </figure>
+    <p class="lede" data-step>Seventeen placed of thirty-eight eligible. Nine drives open, one closing this week. <strong>The season, on one screen.</strong></p>
+  </div>
+</section>
+
+<!-- ============================================================ 23 -->
+<section class="slide slide--proof" data-sec="demo" data-title="Placement cell">
+  <div class="wrap">
+    <p class="kicker">Placement officer &middot; Season analytics</p>
+      <figure class="shot" data-shot="assets/shots/po-cell.png" data-url="{{collegeDomain}}/placements/cell">
+        <img src="assets/shots/po-cell.png" alt="Placement cell analytics: placement rate, highest and average package, pipeline stages, department-wise outcomes and top recruiters">
+      </figure>
+    <p class="lede" data-step>Rate, highest package, average package, the full pipeline, department by department. <strong>This is the page a NAAC report is built from.</strong></p>
+  </div>
+</section>
+
+<!-- ============================================================ 24 -->
+<section class="slide slide--proof" data-sec="demo" data-title="The admin panel">
+  <div class="wrap">
+    <p class="kicker">Admin &middot; The college's own control panel</p>
+    <figure class="shot wide" data-shot="assets/shots/admin-cms.png" data-url="{{collegeDomain}}/admin">
+      <img src="assets/shots/admin-cms.png" alt="CollegeOS admin dashboard with applications, portal users, open drives, library items, application status and content counts">
+    </figure>
+    <div class="qa">
+      <div class="q" data-step>
+        <span class="ask">Who updates the website?</span>
+        <span class="ans">Your own staff, from this screen.</span>
+      </div>
+      <div class="q" data-step>
+        <span class="ask">And if we want a change?</span>
+        <span class="ans">You make it here. No developer to call, no bill, no waiting.</span>
+      </div>
+      <div class="q" data-step>
+        <span class="ask">Where do admission enquiries go?</span>
+        <span class="ans">Into this list, with a status, instead of one person's inbox.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ 25 -->
+<section class="slide slide--demo" data-sec="demo" data-title="LIVE: make it their college" data-demo="/">
+  <div class="wrap">
+    <div class="chrome">
+      <span class="act">Act 2 &middot; Make it theirs</span>
+    </div>
+    <div class="frame"></div>
+  </div>
+</section>
+
+<!-- ============================================================ 26 -->
+<section class="slide" data-sec="microsoft" data-title="One more problem: identity">
+  <div class="wrap">
+    <p class="kicker">One more problem</p>
+    <h2 class="big">Every student already has five logins.<br><span class="accent">None of them belong to the college.</span></h2>
+    <div class="vs">
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <p class="kicker muted">How a student signs in today</p>
+        <div class="stacklist">
+          <span>Personal Gmail</span><span>A WhatsApp number</span><span>An ERP account</span><span>Separate portal logins</span>
+        </div>
+      </div>
+      <div class="mid">&rarr;</div>
+      <div style="display:flex;flex-direction:column;gap:12px" data-step>
+        <p class="kicker">With Microsoft 365 for the institution</p>
+        <div class="stacklist good">
+          <span>student@{{collegeDomain}}</span><span>faculty@{{collegeDomain}}</span><span>One sign-in, including CollegeOS</span>
+        </div>
+      </div>
+    </div>
+    <p class="lede" data-step>We help the college set up Microsoft 365, so every student and staff member gets an official college account. <strong>The identity belongs to the institution, not to a personal inbox.</strong></p>
+    <p class="foot">Licensing, Student Use Benefit and eligibility subject to Microsoft's education licensing terms and the institution's agreement.</p>
+  </div>
+</section>
+
+<!-- ============================================================ 27 -->
+<section class="slide" data-sec="microsoft" data-title="What the college email unlocks">
+  <div class="wrap">
+    <p class="kicker">One institutional identity</p>
+    <div class="cols cols-2" style="align-items:center;grid-template-columns:.82fr 1.18fr">
+      <div style="display:flex;flex-direction:column;gap:clamp(8px,1.4vh,16px)">
+        <p class="mail">student<span class="at">@{{collegeDomain}}</span></p>
+        <p class="mail">faculty<span class="at">@{{collegeDomain}}</span></p>
+        <p class="lede">One sign-in for CollegeOS. No extra password to remember.</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:clamp(10px,1.4vh,18px)">
+        <h2 class="big">For the student, it is not just a login.</h2>
+        <div class="cols cols-2">
+          <div class="card" data-step>
+            <span class="num">Included with the account</span>
+            <ul>
+              <li>Word, Excel, PowerPoint and Outlook</li>
+              <li>Teams for classes and groups</li>
+              <li>1 TB of OneDrive storage</li>
+            </ul>
+          </div>
+          <div class="card hi" data-step>
+            <span class="num">Free student programmes</span>
+            <ul>
+              <li>GitHub Student Pack: GitHub Pro and Copilot</li>
+              <li>JetBrains and Autodesk student licences</li>
+              <li>Figma, Canva and Notion education plans</li>
+              <li>Cloud credits for learning projects</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tick" data-step>Education pricing on laptops and software from major brands</div>
+        <p class="foot" data-step>Each programme verifies students itself and sets its own eligibility. Offers change over time, so treat these as examples, not a guarantee from the college. Microsoft licensing and Student Use Benefit remain subject to Microsoft's education terms and the institution's agreement.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ 28 -->
 <section class="slide" data-sec="microsoft" data-title="Sign-in flow">
   <div class="wrap">
     <p class="kicker">Sign-in flow</p>
@@ -484,13 +464,9 @@
     </div>
     <p class="foot">Licensing, Student Use Benefit and eligibility subject to Microsoft's education licensing terms and the institution's agreement.</p>
   </div>
-  <template class="notes">
-    <p class="say">"The student signs in using the official college identity. Microsoft handles authentication. CollegeOS handles the college experience and permissions."</p>
-    <p class="beat">This distinction matters — say it slowly</p>
-  </template>
 </section>
 
-<!-- ============================================================ 19 -->
+<!-- ============================================================ 29 -->
 <section class="slide" data-sec="microsoft" data-title="Microsoft is not the product">
   <div class="wrap">
     <h2 class="mega sm">Microsoft is not the product.</h2>
@@ -507,13 +483,9 @@
     </div>
     <p class="foot">Microsoft 365 Education plans include services such as Exchange Online, SharePoint Online, OneDrive and Teams; specific features vary by plan and agreement.</p>
   </div>
-  <template class="notes">
-    <p class="say">"We're not trying to build another Microsoft."</p>
-    <p class="say">"We're building the college-specific experience on top of an institutional productivity and identity ecosystem."</p>
-  </template>
 </section>
 
-<!-- ============================================================ 20 -->
+<!-- ============================================================ 30 -->
 <section class="slide" data-sec="microsoft" data-title="The future college">
   <div class="wrap">
     <p class="kicker">The future college</p>
@@ -524,127 +496,37 @@
     </div>
     <h2 class="big">One college. One digital experience.</h2>
   </div>
-  <template class="notes"><p class="say">"This is where we want CollegeOS to go."</p></template>
 </section>
 
-<!-- ============================================================ 21 -->
-<section class="slide" data-sec="microsoft" data-title="Microsoft roadmap">
-  <div class="wrap">
-    <p class="kicker">Roadmap</p>
-    <div class="rail">
-      <div class="row" data-step><span class="i">PHASE 1</span><div><p class="t">Institutional identity</p><p class="s">Microsoft Entra single sign-on for CollegeOS</p></div></div>
-      <div class="row" data-step><span class="i">PHASE 2</span><div><p class="t">Microsoft 365</p><p class="s">Outlook &middot; Teams &middot; OneDrive &middot; SharePoint</p></div></div>
-      <div class="row" data-step><span class="i">PHASE 3</span><div><p class="t">Connected workflows</p><p class="s">Microsoft Graph integrations &middot; calendar &middot; Teams workflows &middot; document workflows &middot; institutional automation</p></div></div>
-    </div>
-    <p class="foot">Licensing, Student Use Benefit and eligibility subject to Microsoft's education licensing terms and the institution's agreement.</p>
-  </div>
-  <template class="notes">
-    <p class="say">"We're starting with identity because that's the foundation. Then we'll connect the services that actually matter to the college."</p>
-    <p class="beat">Never promise A3 licence counts. Say: entitlement is confirmed under the institution's Microsoft education agreement.</p>
-  </template>
-</section>
-
-<!-- ============================================================ 22 -->
-<section class="slide" data-sec="microsoft" data-title="Ask your college">
-  <div class="wrap">
-    <div class="cols cols-2" style="align-items:center">
-      <div style="display:flex;flex-direction:column;gap:20px">
-        <h2 class="mega sm">Ask your college.</h2>
-        <p class="lede">Instead of searching five places, the student asks one question.</p>
-        <p class="lede"><strong>Hand them the phone. Let them type.</strong></p>
-      </div>
-      <div class="phone">
-        <div class="bar"></div>
-        <div class="bubble me">What's the last date for exam fee payment?</div>
-        <div class="bubble ai">The examination fee window closes on the date published in the academic notices section &mdash; here is the notice.</div>
-        <div class="bubble me">Am I eligible for the campus drive?</div>
-        <div class="bubble ai">Based on your current CGPA and backlog status, you are eligible for 5 of the 6 open drives.</div>
-      </div>
-    </div>
-  </div>
-  <template class="notes">
-    <p class="say">"Instead of asking students to search through multiple places, what if they could simply ask their college?"</p>
-    <p class="beat">Give the phone to the director. "Ask it something." Let them type.</p>
-  </template>
-</section>
-
-<!-- ============================================================ 23 -->
-<section class="slide slide--statement" data-sec="microsoft" data-title="AI with a rule">
-  <div class="wrap">
-    <h2 class="mega sm">AI should answer from college information.<br><span class="accent">It should not invent college policy.</span></h2>
-    <p class="lede">The goal isn't a generic chatbot on a college website. The goal is making institutional information easier to access.</p>
-  </div>
-  <template class="notes">
-    <p class="say">If asked about accuracy: "For production, we would put appropriate controls around what information the assistant can use and what it is allowed to answer. We don't want the model inventing college policies or academic information."</p>
-  </template>
-</section>
-
-<!-- ============================================================ 24 -->
-<section class="slide" data-sec="microsoft" data-title="The whole system">
-  <div class="wrap">
-    <p class="kicker">The whole system</p>
-    <div class="diagram">
-      <svg viewBox="0 0 980 430" role="img" aria-label="Full CollegeOS and Microsoft system">
-        <rect class="box hi" x="400" y="4" width="180" height="42" rx="10"/><text class="a" x="490" y="31" text-anchor="middle">COLLEGEOS</text>
-        <path class="link on" d="M490 46 V74 H160 V102"/><path class="link on" d="M490 46 V102"/><path class="link on" d="M490 46 V74 H820 V102"/>
-
-        <rect class="box" x="70" y="102" width="180" height="40" rx="9"/><text class="n" x="160" y="127" text-anchor="middle">PUBLIC</text>
-        <text x="160" y="160" text-anchor="middle">Website</text><text x="160" y="180" text-anchor="middle">Admissions</text>
-        <text x="160" y="200" text-anchor="middle">Departments</text><text x="160" y="220" text-anchor="middle">Placements</text>
-
-        <rect class="box" x="400" y="102" width="180" height="40" rx="9"/><text class="n" x="490" y="127" text-anchor="middle">PEOPLE</text>
-        <text x="490" y="160" text-anchor="middle">Students / Faculty</text><text x="490" y="180" text-anchor="middle">Academic</text>
-        <text x="490" y="200" text-anchor="middle">Placement</text><text x="490" y="220" text-anchor="middle">Resources</text>
-
-        <rect class="box" x="730" y="102" width="180" height="40" rx="9"/><text class="n" x="820" y="127" text-anchor="middle">ADMIN</text>
-        <text x="820" y="160" text-anchor="middle">CMS</text><text x="820" y="180" text-anchor="middle">Branding</text>
-        <text x="820" y="200" text-anchor="middle">Enquiries</text><text x="820" y="220" text-anchor="middle">Content</text>
-
-        <path class="link" d="M160 232 V262 H490 V232"/><path class="link" d="M820 232 V262 H490"/><path class="link" d="M490 262 V286"/>
-        <rect class="box hi" x="370" y="286" width="240" height="42" rx="10"/><text class="a" x="490" y="313" text-anchor="middle">MICROSOFT ENTRA</text>
-        <path class="link" d="M490 328 V352 H180 V378"/><path class="link" d="M490 328 V378"/><path class="link" d="M490 328 V352 H800 V378"/>
-        <rect class="box" x="100" y="378" width="160" height="38" rx="9"/><text x="180" y="402" text-anchor="middle">OUTLOOK</text>
-        <rect class="box" x="410" y="378" width="160" height="38" rx="9"/><text x="490" y="402" text-anchor="middle">TEAMS</text>
-        <rect class="box" x="720" y="378" width="160" height="38" rx="9"/><text x="800" y="402" text-anchor="middle">ONEDRIVE</text>
-      </svg>
-    </div>
-    <h2 class="big">Experience + Identity + Productivity</h2>
-  </div>
-  <template class="notes"><p class="beat">Do not narrate the diagram box by box. One sentence, then move.</p></template>
-</section>
-
-<!-- ============================================================ 25 -->
+<!-- ============================================================ 31 -->
 <section class="slide slide--title" data-sec="offer" data-title="What if this was your college?">
   <div class="wrap">
     <p class="kicker">The question</p>
     <h2 class="mega">What would<br><span class="accent">{{collegeName}}</span><br>look like with CollegeOS?</h2>
     <p class="lede" data-step>Everything you've seen can be adapted around the institution's actual structure and workflows.</p>
   </div>
-  <template class="notes">
-    <p class="beat">Show their branding live if you can. Then stop.</p>
-    <p class="say">"Everything you've seen can be adapted around the institution's actual structure and workflows."</p>
-  </template>
 </section>
 
-<!-- ============================================================ 26 -->
+<!-- ============================================================ 32 -->
 <section class="slide" data-sec="offer" data-title="Founding cohort" data-commercial="1">
   <div class="wrap">
     <p class="kicker">Why now</p>
-    <h2 class="mega sm">We're starting with<br><span class="accent">{{cohortSize}} colleges.</span></h2>
-    <div class="cols cols-3">
-      <div class="card"><h3>Early access</h3><p class="dimtext">First institutions on the platform</p></div>
-      <div class="card"><h3>Closer customisation</h3><p class="dimtext">Built around your actual workflows</p></div>
-      <div class="card"><h3>Direct product feedback</h3><p class="dimtext">Your input shapes the roadmap</p></div>
+    <h2 class="mega sm">The founding cohort is<br><span class="accent">{{cohortSize}} colleges.</span></h2>
+    <div class="slots">
+      <span class="filled"></span><span class="filled"></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+      <em>{{cohortOnboarded}} on board &middot; {{cohortRemaining}} open</em>
     </div>
-    <p class="lede">Founding College Cohort</p>
+    <div class="cols cols-3">
+      <div class="card" data-step><h3>We build around your college</h3><p class="dimtext">Your departments, your workflows, your academic calendar. Not a template we hand over.</p></div>
+      <div class="card" data-step><h3>You get us, not a ticket queue</h3><p class="dimtext">Direct access while we are still small enough for that to be true.</p></div>
+      <div class="card hi" data-step><h3>Your input sets the roadmap</h3><p class="dimtext">What the first colleges ask for is what gets built next.</p></div>
+    </div>
+    <p class="lede" data-step>We are stopping at {{cohortSize}}. <strong>Ten is the number we can work closely with. After that, the next college waits for the following cycle.</strong></p>
   </div>
-  <template class="notes">
-    <p class="say">"We don't want to onboard hundreds of colleges and then discover that every institution has a different workflow. We want to work closely with a small initial group."</p>
-    <p class="beat">Never say "only 10 spots left". Say: "we're opening an initial 10-college founding cohort".</p>
-  </template>
 </section>
 
-<!-- ============================================================ 27 -->
+<!-- ============================================================ 33 -->
 <section class="slide" data-sec="offer" data-title="The offer" data-commercial="1">
   <div class="wrap">
     <div class="cols cols-2" style="align-items:stretch">
@@ -666,20 +548,18 @@
       </div>
     </div>
   </div>
-  <template class="notes"><p class="beat">Do not say "website maintenance". Say "annual platform".</p></template>
 </section>
 
-<!-- ============================================================ 28 -->
+<!-- ============================================================ 34 -->
 <section class="slide slide--statement" data-sec="offer" data-title="Why this price" data-commercial="1">
   <div class="wrap">
     <h2 class="mega sm">This isn't a {{price}} website redesign.<br><span class="accent">It's the annual CollegeOS platform.</span></h2>
     <p class="lede">The website is only the public layer. Behind it: the CMS, the student experience, the faculty experience, administration and the ongoing platform.</p>
     <p class="foot">Microsoft licensing, where required, would be separately quoted based on the institution's licensing arrangement.</p>
   </div>
-  <template class="notes"><p class="beat">Don't defend the price. Explain what they're buying, then stop.</p></template>
 </section>
 
-<!-- ============================================================ 29 -->
+<!-- ============================================================ 35 -->
 <section class="slide" data-sec="offer" data-title="The comparison">
   <div class="wrap">
     <div class="vs">
@@ -699,50 +579,44 @@
     </div>
     <h2 class="big">We don't need to throw away what already works.<br>We need to connect the experience around it.</h2>
   </div>
-  <template class="notes"><p class="beat">Never attack their ERP. This slide is the de-escalation.</p></template>
 </section>
 
-<!-- ============================================================ 30 -->
-<section class="slide slide--statement" data-sec="offer" data-title="Not replace your ERP">
+<!-- ============================================================ 36 -->
+<section class="slide slide--title" data-sec="offer" data-title="Where we go from here">
   <div class="wrap">
-    <h2 class="mega sm">CollegeOS is the digital experience layer.</h2>
-    <div class="rail">
-      <div class="row"><span class="i">EXISTING ERP</span><p class="t">Keep it where it works.</p></div>
-      <div class="row"><span class="i">EXISTING SYSTEMS</span><p class="t">Integrate where useful.</p></div>
-      <div class="row"><span class="i">COLLEGEOS</span><p class="t">Connect the experience.</p></div>
-      <div class="row"><span class="i">MICROSOFT</span><p class="t">Institutional identity &amp; productivity.</p></div>
+    <p class="kicker">Where we go from here</p>
+    <h2 class="mega sm">Your college already has the information.<br><span class="accent">Let's bring it together.</span></h2>
+
+    <div class="cols cols-2" style="align-items:start">
+      <div style="display:flex;flex-direction:column;gap:clamp(8px,1.2vh,14px)">
+        <p class="kicker muted">The next three steps</p>
+        <div class="rail">
+          <div class="row"><span class="i">This week</span><p class="t">A 45-minute session with your team to map what you already run.</p></div>
+          <div class="row"><span class="i">Then</span><p class="t">One department configured on CollegeOS, with your branding and your data.</p></div>
+          <div class="row"><span class="i">After that</span><p class="t">You see it working with real students before the college commits further.</p></div>
+        </div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:clamp(10px,1.4vh,18px)">
+        <div class="card hi">
+          <span class="num">What we need from you</span>
+          <ul>
+            <li>One person we can talk to</li>
+            <li>One department to start with</li>
+            <li>Your college domain, for the identity setup</li>
+          </ul>
+        </div>
+        <p class="lede">Two of {{cohortSize}} colleges are on board. <strong>We would like {{collegeName}} to be one of the next.</strong></p>
+      </div>
+    </div>
+
+    <div class="sign" data-step>
+      <span class="ty">Thank you</span>
+      <span class="who">{{presenterName}}</span>
+      <span class="at">{{presenterEmail}}</span>
+      <span class="at">{{presenterPhone}}</span>
     </div>
   </div>
-  <template class="notes"><p>This removes the biggest objection before they raise it.</p></template>
-</section>
-
-<!-- ============================================================ 31 -->
-<section class="slide" data-sec="offer" data-title="The next step">
-  <div class="wrap">
-    <h2 class="mega sm">Let's start with one college.</h2>
-    <div class="rail">
-      <div class="row"><span class="i">01</span><p class="t">Understand the college's current systems.</p></div>
-      <div class="row"><span class="i">02</span><p class="t">Configure the CollegeOS experience.</p></div>
-      <div class="row"><span class="i">03</span><p class="t">Set up institutional identity / Microsoft integration where applicable.</p></div>
-      <div class="row"><span class="i">04</span><p class="t">Onboard the initial users.</p></div>
-      <div class="row"><span class="i">05</span><p class="t">Collect feedback.</p></div>
-      <div class="row"><span class="i">06</span><p class="t">Expand.</p></div>
-    </div>
-  </div>
-  <template class="notes"><p class="beat">Do not say "thank you". You are selling.</p></template>
-</section>
-
-<!-- ============================================================ 32 -->
-<section class="slide slide--dark" data-sec="offer" data-title="Close">
-  <div class="wrap">
-    <h2 class="mega">Your college already has the information.<br><span class="accent">CollegeOS brings the experience together.</span></h2>
-    <p class="kicker muted" data-step>Website &middot; Students &middot; Faculty &middot; Administration &middot; Identity &middot; Productivity</p>
-    <p class="big" data-step>Let's build your college's digital experience.</p>
-  </div>
-  <template class="notes">
-    <p class="beat">Then stop talking.</p>
-    <p class="say">One sentence version: "Today, college information is everywhere. CollegeOS brings the college experience together, and Microsoft gives that experience an institutional identity."</p>
-  </template>
 </section>
 
 </main>
@@ -752,31 +626,11 @@
   <span id="hud-title"></span>
   <span class="spacer"></span>
   <span id="dots"></span>
-  <span class="timer" id="hud-timer">00:00</span>
   <span id="hud-count">1 / 1</span>
 </div>
 
-<div id="help"><div class="panel">
-  <h4>Presenter controls</h4>
-  <dl>
-    <dt>&rarr; / space</dt><dd>Next &mdash; reveals step by step</dd>
-    <dt>&larr;</dt><dd>Back</dd>
-    <dt>&darr; / &uarr;</dt><dd>Skip a whole slide</dd>
-    <dt>O</dt><dd>Overview grid</dd>
-    <dt>S</dt><dd>Speaker notes</dd>
-    <dt>T</dt><dd>Talk timer</dd>
-    <dt>B</dt><dd>Blackout &mdash; use before the demo</dd>
-    <dt>F</dt><dd>Fullscreen</dd>
-    <dt>digits + Enter</dt><dd>Jump to slide</dd>
-    <dt>?</dt><dd>This panel</dd>
-  </dl>
-</div></div>
+<div id="overview"><h2>Overview &middot; click to jump &middot; Esc to close</h2><div class="grid" id="overview-grid"></div></div>
 
-<aside id="notes"><h4>Speaker notes</h4><div class="body" id="notes-body"></div></aside>
-
-<div id="overview"><h2>Overview &mdash; click to jump &middot; Esc to close</h2><div class="grid" id="overview-grid"></div></div>
-
-<div id="jump"></div>
 <div class="blackout"></div>
 
 <script src="assets/config.js"></script>
