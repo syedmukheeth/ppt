@@ -12,8 +12,8 @@
     showCommercials: true,
     cohortSize: 10,
     cohortOnboarded: 2,
-    price: "\u20B930,000",
-    pricePeriod: "/ year",
+    price: "₹199",
+    pricePeriod: "/ student / year",
     presenterName: "",
     presenterEmail: "",
     presenterPhone: ""

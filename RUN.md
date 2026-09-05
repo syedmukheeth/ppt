@@ -18,12 +18,11 @@ then open `http://localhost:4321`.
 
 | Field | What it does |
 |---|---|
-| `collegeName` | the name on the climax slide ("What would ___ look like with CollegeOS?") |
 | `collegeDomain` | used in `student@…` identity slides |
 | `collegeAccent` | one hex colour, repaints the entire deck |
 | `demoUrl` | the live CollegeOS site the demo slides embed |
-| `showCommercials` | `false` removes the cohort, price and why-price slides entirely |
-| `cohortSize`, `cohortOnboarded`, `price`, `pricePeriod` | the commercial numbers; `cohortOnboarded` lights the slot row on the cohort slide |
+| `showCommercials` | `false` removes the cohort and price slides entirely |
+| `cohortSize`, `cohortOnboarded`, `price`, `pricePeriod` | the commercial numbers; `price` is per student per year; `cohortOnboarded` lights the slot row on the cohort slide |
 | `presenterName`, `presenterEmail`, `presenterPhone` | the signature line on the closing slide; leave any of them empty to hide it |
 
 Save, refresh. Nothing else to edit.

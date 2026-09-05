@@ -142,6 +142,9 @@ h1,h2,h3,p,ul,ol{ margin:0; }
     var(--stage);
 }
 
+.slide--close .wrap{ align-items:center; text-align:center; }
+.slide--close .sign{ border-top:none; padding-top:0; justify-content:center; }
+
 .wordmark{
   font-family:var(--f-display); font-weight:600;
   font-optical-sizing:auto;
@@ -221,6 +224,11 @@ h1,h2,h3,p,ul,ol{ margin:0; }
   color:var(--muted); line-height:1.45; }
 .tick::before{ content:"\2713"; color:var(--accent); font-size:.85em; }
 
+.flow{ font-family:var(--f-mono); font-size:clamp(11px,.86vw,14px);
+  letter-spacing:.14em; text-transform:uppercase; color:var(--muted);
+  display:flex; align-items:center; gap:clamp(8px,1vw,16px); flex-wrap:wrap; }
+.flow .ar{ color:var(--accent); }
+
 .mail{ font-family:var(--f-mono); font-weight:500;
   font-size:clamp(18px,2.5vw,42px); letter-spacing:-.02em; }
 .mail .at{ color:var(--accent); }
@@ -239,6 +247,7 @@ h1,h2,h3,p,ul,ol{ margin:0; }
 /* diagrams: blue stays here, where it reads as "system" */
 .diagram{ width:100%; }
 .diagram svg{ width:100%; height:auto; max-height:58vh; display:block; }
+.slide--title .diagram svg{ max-height:44vh; }
 .diagram text{ font-family:var(--f-mono); fill:var(--muted); font-size:12.5px; letter-spacing:.06em; }
 .diagram text.n{ fill:var(--text); }
 .diagram text.a{ fill:var(--data); }

@@ -12,11 +12,11 @@ window.DECK = {
   demoUrl:        "https://college-os-web.vercel.app",
 
   // --- Commercials -------------------------------------------
-  showCommercials: true,                   // false = hide cohort + price + why-price slides
+  showCommercials: true,                   // false = hide the cohort and price slides
   cohortSize:      10,
   cohortOnboarded: 2,                      // colleges already signed; drives the slot row
-  price:           "\u20B930,000",
-  pricePeriod:     "/ year",
+  price:           "₹199",              // per student
+  pricePeriod:     "/ student / year",
 
   // --- Presenter ---------------------------------------------
   presenterName:  "",                     // shown on the closing slide

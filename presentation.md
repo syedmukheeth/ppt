@@ -1,7 +1,7 @@
 # CollegeOS: presentation preparation
 
 Everything you need for the pitch, in one file.
-Deck lives at `index.html` (36 slides). Run sheet for keys is in `RUN.md`. The deck has no speaker-notes panel, so this file is the script.
+Deck lives at `index.html` (20 slides). Run sheet for keys is in `RUN.md`. The deck has no speaker-notes panel, so this file is the script.
 
 ---
 
@@ -32,11 +32,11 @@ You are not presenting slides. You are walking a director through a problem they
 
 | Section | Slides | Target | Do not |
 |---|---|---|---|
-| Problem | 1-4 | 3 min | Do not rush. The pauses are the product. |
-| Product | 5-6 | 2 min | Do not list features. |
-| **Demo and proof** | 7-25 | **9 min** | One screen, one sentence. Do not narrate every tile. |
-| Microsoft | 26-30 | 3 min | Do not promise licence counts or discount percentages. |
-| Offer and close | 31-36 | 3 min | Say the price once. Say thank you once, at the very end. |
+| Problem | 1-2 | 3 min | Do not rush. The pauses are the product. |
+| Product | 3 | 2 min | Do not list features. |
+| **Demo and proof** | 4-14 | **9 min** | One screen, one sentence. Do not narrate every tile. |
+| Microsoft | 15-16 | 3 min | Do not promise licence counts or discount percentages. |
+| Offer and close | 17-20 | 3 min | Say the price once. Say thank you once, at the very end. |
 
 ---
 
@@ -82,7 +82,7 @@ Sizes are fluid (`clamp()`), verified with every reveal shown at 1280x720, 1366x
 
 ### Screens
 
-The thirteen product screenshots sit inside a browser chrome frame: three dots and the url of the page being shown, drawn by `deck.js` from each figure's `data-url`. The urls use `{{collegeDomain}}`, so they carry the college you set in config. This is what stops them reading as pasted images.
+The nine product screenshots sit inside a browser chrome frame: three dots and the url of the page being shown, drawn by `deck.js` from each figure's `data-url`. The urls use `{{collegeDomain}}`, so they carry the college you set in config. This is what stops them reading as pasted images.
 
 ### Motion
 
@@ -97,27 +97,19 @@ The thirteen product screenshots sit inside a browser chrome frame: three dots a
 
 `→` = press the right arrow. Where a slide has reveals, each `→` shows one more element. That is deliberate. Do not click ahead of your own sentence.
 
-36 slides. Two of them are the live product; everything else in the demo section is a screenshot, so the only things that can fail on stage are the two you chose.
+20 slides. Two of them are the live product; everything else in the demo section is a screenshot, so the only things that can fail on stage are the two you chose.
 
-### SECTION 1: the problem (slides 1-4)
+### SECTION 1: the problem (slides 1-2)
 
-**Slide 1: "Where does a student go when they need something?"** (1 reveal)
+**Slide 1: "Where does a student go when they need something?"** (7 reveals)
 
-> "Before I show you anything, think about one ordinary student in your college."
-> "They want to check their attendance. Where do they go?"
+Ask the question, then stop. Let the room answer it in their heads first.
+
+> "Think about one ordinary student in your college. They want to check their attendance. Where do they go?"
 
 *Pause. Count to two.*
 
-`→` reveals the list.
-
-> "Question papers? Notes? Results? Placements? Notices?"
-> "Is all of that in one place for them?"
-
-**Do not answer for them.**
-
-**Slide 2: where the student actually goes** (6 reveals)
-
-One place lands per press. Say the need, then where they go, then press again.
+Then one press per place. Say the need, then where they actually go.
 
 > "Attendance? An Excel sheet the class in charge forwards on WhatsApp."
 > "Notes? A group chat, somewhere above message 400."
@@ -125,18 +117,21 @@ One place lands per press. Say the need, then where they go, then press again.
 > "Results? A different portal, with a different password."
 > "Notices? A PDF someone screenshotted."
 
-The last press draws the lines between them.
+The next press draws the lines between them. The last press is the answer:
 
-> "Every one of these problems already has a solution. The college paid for most of them."
+> "Every one of these already works. The college paid for most of them."
 > "None of them live in the same place, so the student is the one holding it together."
+> "CollegeOS makes it one place. One login for the student, one for the faculty, one panel for the college."
 
-**Slide 3: it is not only the student** (4 reveals)
+That is the whole pitch in one slide. Everything after it is proof.
 
-One card per press. Read the role line, then one or two of the points under it. Do not read all ten.
+**Slide 2: it is not only the student** (4 reveals)
 
-> Student, looking for information: "Five things to find, five different places."
-> Faculty, keeping the records: "Attendance goes into a register, then Excel, then WhatsApp. The list of students below 75% is made by hand. Internal marks typed twice, once in a sheet and once on the university portal."
-> The college, waiting on someone else: "One notice on the website means calling the developer. A small update waits days. And an enquiry nobody follows up is a seat the college does not fill."
+One card per press. Read the role line, then the two points under it.
+
+> Student, looking for information: "Five things to find, five different places. And they see the notice after the last date."
+> Faculty, keeping the records: "Register, then Excel, then WhatsApp. Internal marks typed twice."
+> The college, waiting on someone else: "One notice means calling the developer. And an enquiry nobody follows up is a seat the college does not fill."
 
 **The faculty card is the one that lands with a director. Slow down there.** If a HOD or senior faculty member is in the room, stop and ask: "Is that how it works here?" Their example beats anything on the slide.
 
@@ -144,118 +139,77 @@ Last press:
 
 > "This is not one person's problem. It is how the college runs."
 
-**Slide 4: "What if the college had one digital layer?"** (1 reveal)
+### SECTION 2: the product (slide 3)
 
-Say nothing for three seconds. `→` reveals the four lines. Read them slowly.
+**Slide 3: COLLEGEOS** (1 reveal)
 
-### SECTION 2: the product (slides 5-6)
+> "That is what CollegeOS is. The public website, the college's own control panel, and role-based experiences for students, faculty and administration."
 
-**Slide 5: COLLEGEOS** (1 reveal)
+Do not narrate the diagram box by box. One sentence, then the reveal:
 
-> "That is what CollegeOS is."
-> "The public website, the college's own control panel, and role-based experiences for students, faculty and administration. One platform."
+> "One place for the public. One place for students. One place for faculty. One place for administration."
 
-**Slide 6: the new college experience** (no reveals)
+### SECTION 3: the demo (slides 4-14)
 
-> "The public sees the college. The college controls its content. Students, faculty and admin each get their own view."
+Say "let me show you" out loud — it is not a slide any more.
 
-Do not narrate the diagram box by box. One sentence, then move.
-
-### SECTION 3: the demo (slides 7-25)
-
-**Slide 7: "Let me show you."**
-
-Stop talking. `→`
-
-**Slide 8: LIVE homepage** *(real site, inside the deck)*
+**Slide 4: LIVE homepage** *(real site, inside the deck)*
 
 Scroll slowly: hero → programmes → departments → admissions → placements → campus → footer.
 
-> "This is the public experience."
-> "The part that matters is what the college can control behind it."
+> "This is the public experience. The part that matters is what the college can control behind it."
 
-**Slide 9: "What does a student actually see?"**
+**Slides 5 to 8: the student portal** (1 reveal each)
 
-One line, then move into the screenshots.
+No live login. These are real screens captured beforehand. One screen, one sentence, press, move. Ninety seconds for all four.
 
-**Slides 10 to 14: the student portal** (1 reveal each)
-
-No live login. These are real screens captured beforehand. One screen, one sentence, press, move. Ninety seconds for all five.
-
-**Slide 10, dashboard.** Let them read it for two seconds before you speak.
+**Slide 5, dashboard.** Let them read it for two seconds before you speak.
 
 > "Same student. Attendance, CGPA, drives, notices. One screen, one login."
 > "And the first thing the college tells them is the thing they needed to know: they are below 75% in one subject."
 
-**Slide 11, attendance.** Callback to the register-Excel-WhatsApp line from slide 3.
+**Slide 6, attendance.** Callback to the register-Excel-WhatsApp line from slide 2.
 
 > "Subject by subject. 239 of 270 classes. One subject short, marked in red."
-> "The list your faculty makes by hand every month is just the first screen the student sees."
+> "Results sit on the next tab. No second portal, no password reset."
 
-**Slide 12, results.**
-
-> "Every semester, every grade, the CGPA. No second portal, no password reset."
-
-**Slide 13, placements.** The eligibility number is the point, not the company names.
+**Slide 7, placements.** The eligibility number is the point, not the company names.
 
 > "Nine drives are open. The system has already worked out that this student qualifies for one."
 > "Nobody filtered that list by hand, and no student found out after the form closed."
 
-**Slide 14, notices.**
+**Slide 8, notices.**
 
 > "The same notice that used to arrive as a screenshot. Now it has a date, a tag and a source."
 
-**Slide 15: "Now the same thing, for the faculty member."** (1 reveal)
-
-> "Register, then Excel, then WhatsApp. That was the old week."
-
-**Slides 16 to 20: the faculty portal** (1 reveal each)
+**Slides 9 to 11: the faculty portal** (1 reveal each)
 
 This is the section a HOD will judge you on. Do not rush it.
 
-**Slide 16, faculty dashboard.**
+**Slide 9, faculty dashboard.**
 
-> "Six classes, fifty students, seven shortages. Nobody counted them by hand."
-> "Registers not started: zero. The college can see that mid-semester, not at the end."
+> "Register, then Excel, then WhatsApp. That was the old week."
+> "Six classes, fifty students, seven shortages, and nobody counted them by hand."
 
-**Slide 17, my classes.**
-
-> "Every class in one list. Next to each one: how many are marked, how many are short."
-
-**Slide 18, marking attendance.** The payoff for slide 3.
+**Slide 10, marking attendance.** The payoff for slide 2.
 
 > "Classes conducted goes in once, at the top. Attendance per student below it. The percentage is calculated as it is typed."
 > "Marks are the same screen, second tab. Nothing is entered twice, and nothing is forwarded to anyone."
 
 If asked about editing after submission, do not promise a workflow you have not built. Say: "Edit rules and lock dates are exactly what we would set up with you during onboarding."
 
-**Slide 19, faculty notices.**
-
-> "Register for the FDP by 10 July. Submit internal marks by 15 July."
-> "The deadline reaches the person who has to act on it, instead of travelling through a WhatsApp chain from the HOD office."
-
-**Slide 20, my students.**
+**Slide 11, my students.**
 
 > "Real accounts on the college domain, not a list that gets forwarded around."
 
-That line is the bridge into the Microsoft section later. Say it and move.
+That line is the bridge into the Microsoft section. Say it and move.
 
-**Slide 21: "And the placement cell, in one season view."** (1 reveal)
+**Slide 12, placement cell.** The management slide of the whole demo.
 
-> "The numbers management asks for, without anyone building a sheet first."
-
-**Slides 22 and 23: the placement officer portal** (1 reveal each)
-
-**Slide 22, dashboard.**
-
-> "Seventeen placed of thirty-eight eligible. Nine drives open, one closing this week."
-
-**Slide 23, placement cell.** The management slide of the whole demo.
-
-> "Placement rate, highest package, average package, the full pipeline from applied to offered, department by department."
+> "Seventeen placed of thirty-eight eligible. Rate, packages, the full pipeline, department by department."
 > "This is the page a NAAC report gets built from, and it is already built."
 
-**Slide 24: the admin panel** (3 reveals)
+**Slide 13: the admin panel** (3 reveals)
 
 Let the screen sit first. Then one question per press, and answer it in one line.
 
@@ -263,9 +217,9 @@ Let the screen sit first. Then one question per press, and answer it in one line
 > "And if you want a change? You make it here. No developer to call, no bill, no waiting."
 > "Where do admission enquiries go? Into this list, with a status, instead of one person's inbox."
 
-This is the direct answer to the college card on slide 3. Say it plainly; the screen is doing the arguing.
+This is the direct answer to the college card on slide 2. Say it plainly; the screen is doing the arguing.
 
-**Slide 25: LIVE, make it their college** ← *the strongest moment in the deck*
+**Slide 14: LIVE, make it their college** ← *the strongest moment in the deck*
 
 > "Can I use your college as an example?"
 
@@ -276,9 +230,9 @@ Change: college name → logo → primary colour → accent colour. Save. Refres
 > "Same platform. Your institution."
 > "The college does not need a developer every time it wants to change its own identity."
 
-### SECTION 4: Microsoft (slides 26-30)
+### SECTION 4: Microsoft (slides 15-16)
 
-**Slide 26: one more problem, identity** (2 reveals)
+**Slide 15: one more problem, identity** (3 reveals)
 
 Microsoft enters *here*, not earlier. They now know what CollegeOS is, so identity reads as the missing piece rather than a vendor pitch.
 
@@ -287,86 +241,68 @@ Microsoft enters *here*, not earlier. They now know what CollegeOS is, so identi
 
 `→`
 
-> "We help the college set up Microsoft 365, so every student and staff member gets an official college account."
-> "The identity belongs to the institution, not to a personal inbox."
+> "We set up Microsoft 365 for the college, so every student and staff member gets an official account. The identity belongs to the institution, not to a personal inbox."
 
-**Slide 27: what the college email unlocks** (4 reveals)
+Last press is the sign-in line. Say it slowly, the distinction matters:
+
+> "Continue with Microsoft. Microsoft handles the authentication. CollegeOS already knows the role and the permissions."
+
+**Slide 16: what the college email unlocks** (3 reveals)
 
 This is the slide students care about, and the one a director can repeat to parents.
 
 > "Included with the account: Word, Excel, PowerPoint, Outlook, Teams, and a terabyte of OneDrive."
 > "On top of that, the free student programmes: GitHub Student Pack with Copilot, JetBrains and Autodesk licences, Figma, Canva, Notion."
-> "And education pricing on laptops and software from the major brands."
 
-**Do not quote a discount percentage.** Vendor education pricing changes by brand, model and country, and anyone who buys hardware will know the real number better than the slide does. If pressed: "It varies by vendor, and I would rather you check the current figure than take mine."
+**Do not quote a discount percentage** on hardware or software. Vendor education pricing changes by brand, model and country. If pressed: "It varies by vendor, and I would rather you check the current figure than take mine."
 
-**Slide 28: sign-in flow** (no reveals)
+### SECTION 5: the offer and the close (slides 17-20)
 
-Say this one slowly, the distinction matters:
-
-> "The student signs in with the official college identity. Microsoft handles authentication. CollegeOS handles the college experience and the permissions."
-
-**Slide 29: Microsoft is not the product**
-
-> "We are not trying to build another Microsoft. We build the college-specific experience on top of an institutional identity and productivity layer."
-
-**Slide 30: the future college**
-
-> "One college. One digital experience."
-
-### SECTION 5: the offer and the close (slides 31-36)
-
-**Slide 31: "What would [their college] look like with CollegeOS?"** (1 reveal)
-
-Set `collegeName` in `assets/config.js` before the meeting so their name is on the screen.
-
-> "Everything you have seen can be shaped around your actual departments and workflows."
-
-Then stop.
-
-**Slide 32: founding cohort** (4 reveals)
+**Slide 17: founding cohort** (4 reveals)
 
 The slot row does the work: ten slots, two lit.
 
-> "The founding cohort is ten colleges. Two are already on board, so eight are open."
+> "We are taking ten colleges. Two are already in."
 > "We are not trying to sign a hundred colleges and then find out every one of them works differently. Ten is the number we can actually build around."
-> "After ten, the next college waits for the following cycle."
+> "After ten, the next college waits for the following year."
 
 The scarcity is real, so state it flatly and stop. Do not add pressure on top of a true number, and never say "spots" or "hurry". If they ask who the two are, name them only with permission; otherwise: "I would rather not name them before they have launched."
 
 Keep `cohortOnboarded` in `assets/config.js` current and the slot row follows.
 
-**Slide 33: the offer** (8 reveals)
+**Slide 18: the offer** (9 reveals)
 
-Let the inclusions stack up while you stay quiet. Say the price once, then stop.
+The price is per student, per year. Say the number once, then let the two lists stack up while you stay quiet.
 
-**Slide 34: why this price**
+> "It is ₹199 per student, per year."
+> "For that, every student gets a college login of their own, attendance, results, notices and placements in one place, on a phone or a laptop."
+> "The college gets the website, the branding control, the CMS, the faculty tools, and the updates through the year."
+> "That is under ₹17 a month for each student."
 
-> "This is not a website redesign. It is the annual CollegeOS platform."
-> "The website is the public layer. Behind it: the control panel, the student experience, the faculty experience, administration, and the platform through the year."
+Do not defend the price. Say what they are buying, then stop. If they ask for the total, do the multiplication out loud with their own student count — do not put it on the screen.
 
-Do not defend the price. Explain what they are buying, then stop.
+**Slide 19: the comparison.** Never attack their ERP.
 
-**Slide 35: the comparison.** Never attack their ERP.
+> "Microsoft handles the identity. We handle the experience. Nothing that already works gets thrown away."
 
-> "We do not need to throw away what already works. We need to connect the experience around it."
+**Slide 20: thank you**
 
-**Slide 36: where we go from here** (1 reveal)
+The ask is not on the screen any more, so it has to be said. Keep it small:
 
-The ask. Make saying yes small.
-
-> "Your college already has the information. Let us bring it together."
 > "This week: a forty-five minute session with your team, to map what you already run."
-> "Then: one department configured on CollegeOS, with your branding and your data."
+> "Then: one department on CollegeOS, with your branding and your data."
 > "After that: you see it working with real students, before the college commits to anything further."
-> "What we need from you is one person to talk to, one department to start with, and your domain for the identity setup."
-> "Two of ten colleges are on board. We would like yours to be one of the next."
+> "We need one person to talk to, one department to start with, and your domain for the identity setup."
 
-`→` reveals the signature line. Say thank you once, then **stop talking**. Whoever speaks first after the ask, loses.
+Then the last slide, and one line only:
+
+> "Thank you."
+
+Then **stop talking**. Whoever speaks first after the ask, loses.
 
 ### The screenshots
 
-Thirteen screens live in `assets/shots/`. Student: `dashboard`, `attendance`, `results`, `placements`, `notices`. Faculty: `faculty-dashboard`, `faculty-classes`, `faculty-register`, `faculty-notices`, `faculty-students`. Placement officer: `po-dashboard`, `po-cell`. Admin: `admin-cms`. All `.png`.
+Nine screens are used by the deck, all in `assets/shots/`. Student: `dashboard`, `attendance`, `placements`, `notices`. Faculty: `faculty-dashboard`, `faculty-register`, `faculty-students`. Placement officer: `po-cell`. Admin: `admin-cms`. All `.png`. Four more (`results`, `faculty-classes`, `faculty-notices`, `po-dashboard`) are still in the folder but no longer on a slide.
 
 If a file is missing, the slide shows a dashed box naming it instead of a broken image. Recapture at a wide window and the same zoom each time, so the set looks like one system. Two known fixes before the next pitch: the department row reading "chemical;" on the placement cell screen, and the mixed `@veritas.edu` / `@mukheeth.edu` domains across the demo data.
 
@@ -468,7 +404,7 @@ Last time went badly because you were performing a presentation. This time you a
 
 **The night before**
 
-- [ ] `assets/config.js` → set `collegeName`, `collegeDomain`, and `collegeAccent` (their brand colour, if you can find it)
+- [ ] `assets/config.js` → set `collegeDomain` and `collegeAccent` (their brand colour, if you can find it)
 - [ ] Decide `showCommercials`. `true` shows cohort + price, `false` removes those three slides for a first meeting
 - [ ] Confirm with your founder that ₹30,000 and the 10-college cohort are approved to say out loud
 - [ ] Full run, out loud, under 25 minutes
@@ -497,16 +433,16 @@ Last time went badly because you were performing a presentation. This time you a
 |---|---|
 | Live site slow or blank in the frame | Click **Open in new tab** on that slide. Keep talking while it loads. |
 | In-frame login won't stick | Present the login act from a real browser tab, alt-tab back to the deck. Rehearse this once. |
-| No internet at all | Demo is dead, do not fake it. Say: "I'd rather show you the live product than a screenshot; can we do a 20-minute follow-up call where I walk you through it?" Then pitch slides 1-7 and 26-36 and book the follow-up. That is a better meeting than a broken demo. |
+| No internet at all | Demo is dead, do not fake it. Say: "I'd rather show you the live product than a screenshot; can we do a 20-minute follow-up call where I walk you through it?" Then pitch slides 1-3 and 15-20 and book the follow-up. That is a better meeting than a broken demo. |
 | Projector washes out the colours | Press `F` for fullscreen; the dark canvas and off-white text are already tuned for weak projectors. Do not switch to a light theme mid-pitch. |
 | You lose your place | `O` for the overview grid, click the slide you want. |
-| They jump ahead ("what's the price?") | Answer in one line, "₹30,000 a year for the platform", then: "Can I show you what that includes? It'll take four minutes." Get back to the demo. |
+| They jump ahead ("what's the price?") | Answer in one line, "₹199 per student, per year", then: "Can I show you what that includes? It'll take four minutes." Get back to the demo. |
 
 ---
 
 ## 10. Where the tier-3 detail comes from
 
-Used only to keep slide 3 honest. Do not quote these on stage.
+Used only to keep slide 2 honest. Do not quote these on stage.
 
 - Minimum attendance rules, the 75% bar and paid condonation between 65% and 74%: [PixelVolt, minimum attendance in Indian colleges](https://pixelvoltapps.in/blogs/minimum-attendance-in-college-india)
 - Condonation process and the HOD paperwork behind it: [University of Calicut, condonation of shortage of attendance](https://uoc.ac.in/index.php/student-zone/how-to-apply/14-sample-data-articles/782-condonation-of-shortage-of-attendance)
