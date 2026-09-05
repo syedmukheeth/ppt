@@ -13,7 +13,7 @@
     cohortSize: 10,
     cohortOnboarded: 2,
     price: "₹199",
-    pricePeriod: "/ student / year",
+    pricePeriod: "/ student / month",
     presenterName: "",
     presenterEmail: "",
     presenterPhone: ""

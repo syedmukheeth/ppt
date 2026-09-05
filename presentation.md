@@ -272,12 +272,12 @@ Keep `cohortOnboarded` in `assets/config.js` current and the slot row follows.
 
 **Slide 18: the offer** (9 reveals)
 
-The price is per student, per year. Say the number once, then let the two lists stack up while you stay quiet.
+The price is per student, per month. Say the number once, then let the two lists stack up while you stay quiet.
 
-> "It is ₹199 per student, per year."
+> "It is ₹199 per student, per month."
 > "For that, every student gets a college login of their own, attendance, results, notices and placements in one place, on a phone or a laptop."
 > "The college gets the website, the branding control, the CMS, the faculty tools, and the updates through the year."
-> "That is under ₹17 a month for each student."
+> "That is under ₹7 a day for each student."
 
 Do not defend the price. Say what they are buying, then stop. If they ask for the total, do the multiplication out loud with their own student count — do not put it on the screen.
 
@@ -318,8 +318,8 @@ Rehearse these out loud. One or two sentences each. Long answers read as nervous
 **"We already have an ERP."**
 > "Good, keep it. We're not replacing your ERP. CollegeOS is the experience layer around your existing systems. Where integration is useful, we integrate."
 
-**"Why ₹30,000?"**
-> "It's an annual platform subscription, not a website project. Website, CMS, student experience, faculty experience, administration, plus maintenance and updates for the year."
+**"Why ₹199 a student?"**
+> "It's a platform subscription, not a website project. Website, CMS, student experience, faculty experience, administration, plus maintenance and updates. It scales with the college instead of a flat bill."
 
 **"How does Microsoft SSO work?"**
 > "The student clicks 'Continue with Microsoft'. Microsoft Entra ID authenticates them over standard OAuth 2.0 / OpenID Connect. CollegeOS receives the verified identity and applies the role and permissions. We never handle their password."
@@ -436,7 +436,7 @@ Last time went badly because you were performing a presentation. This time you a
 | No internet at all | Demo is dead, do not fake it. Say: "I'd rather show you the live product than a screenshot; can we do a 20-minute follow-up call where I walk you through it?" Then pitch slides 1-3 and 15-20 and book the follow-up. That is a better meeting than a broken demo. |
 | Projector washes out the colours | Press `F` for fullscreen; the dark canvas and off-white text are already tuned for weak projectors. Do not switch to a light theme mid-pitch. |
 | You lose your place | `O` for the overview grid, click the slide you want. |
-| They jump ahead ("what's the price?") | Answer in one line, "₹199 per student, per year", then: "Can I show you what that includes? It'll take four minutes." Get back to the demo. |
+| They jump ahead ("what's the price?") | Answer in one line, "₹199 per student, per month", then: "Can I show you what that includes? It'll take four minutes." Get back to the demo. |
 
 ---
 

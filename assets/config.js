@@ -16,7 +16,7 @@ window.DECK = {
   cohortSize:      10,
   cohortOnboarded: 2,                      // colleges already signed; drives the slot row
   price:           "₹199",              // per student
-  pricePeriod:     "/ student / year",
+  pricePeriod:     "/ student / month",
 
   // --- Presenter ---------------------------------------------
   presenterName:  "",                     // shown on the closing slide
