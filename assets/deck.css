@@ -281,19 +281,15 @@ h1,h2,h3,p,ul,ol{ margin:0; }
 
 .scatter .node{
   position:absolute; z-index:2;
-  width:clamp(146px,15.8vw,224px);
   background:var(--ink-800);
   border:1px solid var(--line);
-  border-radius:var(--r-md);
-  padding:clamp(11px,.9vw,16px) clamp(12px,1vw,18px);
-  display:flex; flex-direction:column; gap:6px;
+  border-radius:999px;
+  padding:clamp(10px,.8vw,14px) clamp(16px,1.4vw,26px);
+  display:inline-flex; white-space:nowrap;
 }
 .scatter .node .need{
-  font-family:var(--f-mono); font-size:clamp(9.5px,.72vw,11.5px);
+  font-family:var(--f-mono); font-size:clamp(10px,.78vw,13px);
   letter-spacing:.2em; text-transform:uppercase; color:var(--accent);
-}
-.scatter .node .where{
-  font-size:clamp(12px,.94vw,16px); color:var(--muted); line-height:1.38;
 }
 
 .scatter .n1{ left:0;     top:4%;   --tilt:-3deg;  }
