@@ -501,3 +501,14 @@ body.is-blackout .blackout{ display:block; }
     page-break-after:always; height:100vh; }
   [data-step]{ opacity:1 !important; transform:none !important; }
 }
+
+/* two screenshots side by side on one proof slide */
+.shots-2{
+  display:grid; grid-template-columns:1fr 1fr;
+  gap:clamp(12px,1.2vw,22px); align-items:start; min-height:0;
+}
+.shots-2 .shot img{ max-height:48vh; }
+@media (max-width:900px){
+  .shots-2{ grid-template-columns:1fr; }
+  .shots-2 .shot img{ max-height:30vh; }
+}
